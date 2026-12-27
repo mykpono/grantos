@@ -1,0 +1,4 @@
+- Read `Index.md` first. It says which documents are current.
+- Keep the docs consistent with each other and with the product.
+- Record decisions with their reasons in `Decisions.md`.
+- If a request goes against a logged decision, say so and ask before changing anything.
